@@ -1,0 +1,112 @@
+# Nouveautés
+
+## 2.7.0
+- Dictée : choisis ton raccourci (une touche seule, gauche ou droite, ou une combinaison). Piko l'affiche, signale les conflits avec macOS et tes autres raccourcis, et revient au défaut en un clic. Maintien pour parler, appui bref pour les mains libres.
+- Dictée : option « Mettre les médias en pause » pendant l'enregistrement, avec reprise automatique de ce que Piko a mis en pause (YouTube compris).
+- Presse-papiers : historique local (texte, liens, images) qui défile librement, avec recherche, filtres, recopie ou collage direct, durée de conservation, pause, apps exclues et limite pour les images. Rien ne quitte ton Mac ; les mots de passe sont ignorés.
+- Boîte à fichiers : secoue le pointeur pendant un glisser pour faire apparaître une boîte flottante, déposes-y des fichiers, sélectionnes-en un ou plusieurs et glisse-les où tu veux. Vignettes avec aperçu réel ; les originaux ne bougent pas.
+- Quotas dans le tiroir : deux anneaux autour du logo de chaque agent (5 h et semaine restants) pour Claude, Codex, Antigravity, OpenCode Go, GitHub Copilot, Z.ai GLM, Kimi Code et MiniMax. Au survol, le détail et l'heure de remise à zéro ; choisis lesquels afficher.
+- Actions Finder : une barre en bas de la fenêtre du Finder pour demander en langage courant de renommer, ranger, dupliquer ou créer des dossiers. Modèle et niveau de raisonnement choisis dans les réglages et modifiables dans la barre. Aperçu avant tout déplacement ou renommage, rien n'est jamais écrasé, annulation possible. Raccourcis tout prêts à créer toi-même.
+- Utilitaires personnalisés : décris un petit outil, un agent IA le code pour Piko dans une discussion de la fenêtre flottante, où tu précises au fil des échanges. Active-le, range-le dans le tiroir, donne-lui un raccourci et une icône, modifie-le ou répare-le par l'IA, et reviens à une version précédente. Import et export en fichier .pikoext.
+- Tiroir : réordonne ses fonctions par glisser-déposer, masque celles dont tu n'as pas besoin et donne-leur un raccourci.
+- Configuration assistée par IA : en haut de Réglages › Agents IA (et dès la première ouverture), « Copier la demande » prépare un message à coller dans ton agent IA habituel (app ChatGPT, Claude…). Il vérifie tes abonnements, installe avec ton accord les agents compatibles, t'aide à te connecter et les teste avec Piko. Les installations manuelles restent disponibles.
+- Agents IA : état clair pour chacun (Non installé, Installé, connexion à vérifier, Non connecté, Opérationnel, Erreur de configuration) et bouton « Revérifier » qui relance la détection et envoie un court message de test à chaque agent.
+
+## 2.6.1
+- Tiroir : choisis son bord, gauche ou droite, dans Réglages › Démarrage & fenêtres. Une fois ouvert, glisse sa petite tirette pour régler sa hauteur le long du bord ; bouton « Mi-hauteur » pour revenir au centre. Bord et hauteur restent gardés aux prochains lancements.
+- Info-bulles des réglages Tiroir / Flottante et Gauche / Droite : elles restent entières dans la fenêtre au lieu de passer derrière.
+
+## 2.6.0
+- Tiroir Piko : un petit trait toujours présent à l'écran ; au survol, il se déplie sur la mascotte (clic : dernière discussion) et sur Annoter, Nouvelle discussion, Discussions et Réglages. Glisse la mascotte pour le poser où tu veux, sur n'importe quel écran ; près d'un bord, il s'y colle. Au choix dans les réglages : Tiroir ou Mascotte flottante.
+- Antigravity CLI remplace Gemini CLI parmi les agents : Piko lance le CLI officiel de Google, sans jamais toucher à ta connexion.
+- Agents à installer : le bouton Installer lance l'installation officielle dans le Terminal puis propose la connexion ; Piko détecte l'agent tout seul. Le bouton Connexion reste disponible.
+- Dictée : le raccourci démarre à coup sûr, même sur un appui très bref, et une nouvelle dictée peut commencer pendant le traitement de la précédente.
+- Dictée pendant l'annotation : le texte s'écrit dans le commentaire ouvert, et l'indicateur passe en haut de l'écran pour rester visible.
+- Réglage « Indicateur » : place la pastille de dictée en haut ou en bas, à gauche, au centre ou à droite.
+- Mode d'écriture « Normal » sans modèle, instantané : la reformulation ne s'applique que dans les logiciels que tu choisis.
+
+## 2.5.0
+- Bouton « Donner mon avis » bien visible en bas de la barre latérale des réglages : dégradé animé aux couleurs de ton accent, il ouvre le formulaire de retours (bug, idée, amélioration).
+- Quand une nouvelle version de Piko est trouvée, ce bouton devient « Mettre à jour Piko » et lance l'installation en un clic.
+
+## 2.4.0
+- Dictée par API : en plus des modèles téléchargés, choisis un modèle en ligne (OpenAI, Google Gemini, Mistral Voxtral, OpenRouter, Groq, Deepgram, ElevenLabs Scribe, ou toute API compatible OpenAI). Rien à télécharger ; clés gardées dans le trousseau de macOS, bouton Tester et liste des modèles du service.
+- Un message (ou une capture) envoyé pendant qu'un agent travaille oriente la tâche au lieu d'attendre dans une file : l'échange en cours s'arrête et l'agent repart aussitôt dans la même session en tenant compte de ta précision. Avec OpenBot, le message part tout de suite à l'agent.
+
+## 2.3.0
+- Dictée partout : maintiens une touche (⌥ droite par défaut), parle, relâche ; le texte s'écrit dans n'importe quelle app. Appui bref : mains libres. Esc annule.
+- Modèles de reconnaissance au choix, téléchargeables selon leur poids : dictée de macOS (0 Mo), Whisper Base, Small, Large v3 Turbo et Turbo HD, Parakeet v3 (NVIDIA). Tout tourne sur le Mac.
+- Modes d'écriture : Brut, Propre, E-mail pro, Message décontracté, Liste à puces, Prompt pour IA, Traduire en anglais, et tes modes perso ; un mode par logiciel.
+- Reformulation par Apple Intelligence (sur le Mac) ou par ton agent ; commande vocale sur un texte sélectionné (« plus court », « en anglais »).
+- Dictionnaire perso (orthographe des noms, remplacements, raccourcis de texte), historique des 50 dernières dictées, option pour laisser chaque dictée dans le presse-papiers.
+- Réglages réorganisés en catégories : Espace, Agents IA, Outils, Apparence, Général.
+- Pastille de dictée discrète au-dessus du Dock.
+
+## 2.2.0
+- « Regarde-moi faire » : Piko observe une manipulation dans un logiciel (menus, boutons, raccourcis, images des étapes, commentaire à voix haute) et ton agent en fait une recette réutilisable, avec ses variables.
+- Recettes : revue modifiable, essai à blanc sur une copie avec images avant/après, lancement en un clic depuis le pop-up (celles du logiciel en cours d'abord).
+- Gestes répétés : sur ton accord, Piko repère une suite de menus ou raccourcis faite 3 fois et propose d'en faire une recette.
+- Commande vocale pendant l'annotation (⇧⌘D) : parle pour commenter le repère ouvert, dis « suivant », « envoie », « efface », « zone », « flou », « autre capture »…
+- Bouton « Reprendre le fil » lisible en thème clair.
+
+## 2.1.0
+- Annotation par zone : entoure un logo, encadre un paragraphe ou trace une flèche, en plus des points (outils 1 à 4).
+- Bouton « + » dans l'annotation : garde la capture, ferme le cadre pour changer d'écran (par exemple un autre moment d'une vidéo), puis reprends avec le raccourci. Toutes les captures partent ensemble.
+- Le chat ne défile plus tout seul quand tu relis un ancien message ; « Reprendre le fil » te ramène en bas.
+- Pop-up redimensionnable par sa poignée, taille gardée pour les prochaines ouvertures.
+- Consignes par logiciel, jointes au premier message d'une discussion lancée depuis ce logiciel.
+- Agents CLI non détectés : liens de téléchargement et de connexion.
+- « Nouvelle discussion » et « Continuer la discussion » côte à côte, avec explication au survol.
+- Mascotte réduite : boutons au survol (rouvrir, annoter, nouvelle discussion, discussions, masquer).
+- Petits sons de clic (désactivables dans Comportement).
+- Polices personnalisables pour les titres, le texte et les infos techniques, parmi toutes celles du Mac, avec aperçus.
+- Outil « Flouter » : une info privée est pixellisée pour de bon dans l'image envoyée.
+- Captures gardées avec « + » : numéros qui se suivent et légende au choix (« moment 0:12 »).
+- Répondre à un passage précis d'une réponse de l'agent.
+- Notification macOS quand l'agent répond pop-up fermé ; un clic rouvre la discussion.
+- Contexte du logiciel joint à la capture : titre de la fenêtre et document ouvert (désactivable).
+- Favoris liés à un logiciel, proposés en premier quand tu y travailles.
+- Statistiques locales et privées : captures, messages, repères, logiciels, agents.
+- Première ouverture : animation plein écran, visite guidée et démo interactive dans la vraie fenêtre de capture.
+
+## 2.0.0
+- Nouvelle identité : mascotte et logos stickers entièrement animés, typographies Gantari et Erica One.
+- 18 icônes d'app au choix, qui suivent ta couleur d'accent dans le Dock.
+- Thème clair complet et thème automatique ; le sombre reste celui de départ.
+- Piko parle anglais : langue au choix dans Réglages › Comportement.
+- Consignes permanentes pour tes agents, et demandes favorites à portée de « / » dans le pop-up.
+- Dictée dans le pop-up et l'annotation (micro ou ⌘D), reconnue sur ton Mac.
+- Suppression automatique des anciennes discussions, au choix.
+- Export et import des réglages, sans clés ni discussions.
+
+## 1.10.1
+- Interface peaufinée : barre latérale, réglages et sélecteur de modèle allégés, doublons retirés et hiérarchie plus claire sans changer tes repères.
+
+## 1.10.0
+- Bouton « Envoyer un retour » : signale un bug ou propose une idée depuis les réglages ou le menu de Piko.
+
+## 1.9.0
+- Page « Logiciels » : une demande prête à envoyer à ton agent, pour qu'il apprenne à piloter Photoshop, Illustrator, After Effects ou tout autre logiciel par script.
+- En action directe, les agents en ligne de commande passent d'abord par leurs connecteurs et scripts plutôt que par l'écran.
+
+## 1.8.1
+- Orange par défaut : la couleur de départ de Piko devient l'orange.
+- Nouvelle pastille ronde pour choisir ta propre couleur.
+- Mascotte plus nette : la lueur disparaît de tous les états.
+- Réglages « Texte & Pages » simplifiés.
+- Secours : si une mise à jour échoue, Piko te propose de télécharger la dernière version à la main.
+
+## 1.8.0
+- Mises à jour intégrées : Piko te prévient quand une nouvelle version sort et l'installe en un clic.
+- Image disque avec guide d'installation.
+- Aide claire quand aucun agent n'est installé sur le Mac.
+
+## 1.7.0
+- Agents OpenBot d'un serveur distant, reliés par SSH, dans la même liste que les autres.
+
+## 1.6.0
+- Images importées avec des tags « image 1 », « image 2 ».
+- Dégradés animés lentement et chat allégé.
+
+## 1.5.1
+- Nouvelle mascotte flamme, animations refaites et icône orange et rouge.
