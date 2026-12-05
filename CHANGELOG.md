@@ -1,5 +1,18 @@
 # Nouveautés
 
+## 2.8.0
+- Mises à jour des agents IA : Piko vérifie chaque jour (et à chaque ouverture des réglages) si Claude Code, Codex, OpenCode et Antigravity ont une nouvelle version, l'annonce dans une fenêtre et sur le bouton orange des réglages, et les met à jour en un clic. Mise à jour automatique possible.
+- Modèle refusé parce que l'agent est trop ancien : Piko l'explique et propose « Mettre à jour et renvoyer ». Chaque modèle choisi est testé tout de suite.
+- Réglages réorganisés, avec des noms clairs, une page « Mises à jour » pour Piko et les agents, et une recherche.
+- Discussions : un cercle montre le remplissage du contexte par rapport à ce qu'accepte le modèle ; un clic compacte la discussion. Compaction automatique quand elle approche de la limite (désactivable).
+- Change de modèle ou d'agent en pleine discussion : tout le contexte suit, et un repère indique le changement.
+- Utilitaires beaucoup plus puissants : commandes du Terminal, installation d'outils avec ton accord, accès au web et téléchargements, fichiers, pilotage du Mac (apps, Raccourcis, volume, luminosité, veille), verrouillage du clavier et de la souris pour les nettoyer, raccourcis globaux et fonctionnement en arrière-plan. Chaque accès est demandé à l'activation.
+- Utilitaires : choisis le niveau de raisonnement à la création, et n'importe quel modèle pour les modifier ; le modèle se change aussi dans leur discussion.
+- Compactage : choisis dans Réglages › Agents et modèles le modèle qui rédige les résumés (un modèle rapide et économique suffit). Au survol du cercle, les chiffres exacts du contexte.
+- Antigravity : le niveau de raisonnement est celui du modèle choisi (Low, High…) ; celui de Piko est grisé pour éviter les conflits.
+- Agents OpenBot : on peut passer d'un modèle CLI à un agent OpenBot en pleine discussion.
+- Correctif : un utilitaire sans permission Internet ne peut vraiment plus accéder au réseau.
+
 ## 2.7.0
 - Dictée : choisis ton raccourci (une touche seule, gauche ou droite, ou une combinaison). Piko l'affiche, signale les conflits avec macOS et tes autres raccourcis, et revient au défaut en un clic. Maintien pour parler, appui bref pour les mains libres.
 - Dictée : option « Mettre les médias en pause » pendant l'enregistrement, avec reprise automatique de ce que Piko a mis en pause (YouTube compris).
