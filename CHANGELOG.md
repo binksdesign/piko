@@ -1,5 +1,15 @@
 # Nouveautés
 
+## 2.9.0
+- Thèmes : six thèmes complets — Original, Pulse, Mono, Liquid Glass, Obsidian et Obsidian Pulse — en clair et en sombre. Toute l'interface et les utilitaires suivent le thème choisi dans Réglages › Apparence.
+- Pulse : icônes pixel (Pixelarticons, licence MIT), coins en escalier et lueurs néon, plus douces autour du chat.
+- Obsidian Pulse : le relief d'Obsidian avec les lueurs de Pulse.
+- Liquid Glass plus lisible, même quand deux fenêtres se superposent.
+- Crée ou modifie un thème en le demandant à un agent : choix du modèle et du raisonnement, jusqu'à six images de référence ; la demande ouvre une discussion et le thème rejoint ta galerie.
+- Antigravity : le raisonnement est aussi grisé dans Texte, Page web et la barre du Finder, puisque le modèle le gère déjà.
+- Utilitaires : SDK 3 — IA et agents, écran, souris et fenêtres, évènements et programmation, SQLite, trousseau, audio, interface, messages, médias, position, serveur local. Chaque accès est demandé à l'activation.
+- Ombres corrigées : plus d'ombre coupée derrière les messages ni au bord des listes. Le tiroir n'a plus de contour ni de lueur.
+
 ## 2.8.0
 - Mises à jour des agents IA : Piko vérifie chaque jour (et à chaque ouverture des réglages) si Claude Code, Codex, OpenCode et Antigravity ont une nouvelle version, l'annonce dans une fenêtre et sur le bouton orange des réglages, et les met à jour en un clic. Mise à jour automatique possible.
 - Modèle refusé parce que l'agent est trop ancien : Piko l'explique et propose « Mettre à jour et renvoyer ». Chaque modèle choisi est testé tout de suite.
