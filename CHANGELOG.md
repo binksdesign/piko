@@ -1,5 +1,13 @@
 # Nouveautés
 
+## 2.10.0
+- Flou progressif translucide sur tous les thèmes (y compris Original) : les contenus défilent derrière les en-têtes, la recherche et les boutons avec un dégradé de flou continu, sans bloc opaque ni teinte.
+- Passe design sur Pulse, Mono, Liquid Glass, Obsidian et Obsidian Pulse (en clair, en sombre et dans les utilitaires) ; suppression complète des ombres coupées dans toutes les listes et panneaux.
+- Vrais logos des IA partout (Claude, OpenAI / ChatGPT, Gemini, OpenCode, Antigravity, DeepSeek, Mistral, Qwen, Grok, Meta, Kimi, MiniMax, Z.ai, Copilot, OpenRouter, Groq, Perplexity, Ollama, Cohere, xAI et OpenBot) dans les réglages, sélecteurs de modèles, discussions et historique.
+- Tiroir plus profondément adapté à chaque thème (toujours sans halo ni bordure externe) et parité complète de la mascotte flottante : placée en bas à droite par défaut mais librement déplaçable, avec raccourcis, utilitaires et quotas qui s'adaptent automatiquement pour ne jamais sortir de l'écran ni sauter au survol.
+- Nouveau tutoriel guidé en 9 étapes accessibles aux créatifs, avec les vraies annotations Piko (cadres, flèches et pastilles numérotées) posées sur les fenêtres ouvertes ; bouton « Relancer le tutoriel » dans Réglages › Général.
+- Correctif : l'infobulle du cercle de compactage du contexte s'affiche désormais bien au premier plan dans la discussion.
+
 ## 2.9.0
 - Thèmes : six thèmes complets — Original, Pulse, Mono, Liquid Glass, Obsidian et Obsidian Pulse — en clair et en sombre. Toute l'interface et les utilitaires suivent le thème choisi dans Réglages › Apparence.
 - Pulse : icônes pixel (Pixelarticons, licence MIT), coins en escalier et lueurs néon, plus douces autour du chat.
