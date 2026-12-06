@@ -1,5 +1,12 @@
 # Nouveautés
 
+## 2.11.0
+- Connexion aux abonnements IA en un clic, sans Terminal : 13 fournisseurs CLI pris en charge directement dans Réglages › Agents et modèles (Claude Code, Codex CLI / ChatGPT, Antigravity CLI / Google, OpenCode, GitHub Copilot, Cursor, Grok CLI, Mistral Vibe, Cline, Kimi Code, Devin CLI, Muse Code et Pi), en plus d'OpenBot local et distant.
+- Installation gérée en un clic dans un dossier dédié de Piko (sans écraser tes CLI existants) avec barre de progression, vérification cryptographique (SHA-256 / SHA-512), mises à jour différées si une tâche est en cours et retour à la version précédente en cas de souci.
+- Authentification officielle dans le navigateur (Codex App Server, Claude Code, protocole ACP, code appareil) suivie d'une page de confirmation bilingue (anglais et français) avec la mascotte Piko et un bouton « Return to Piko ».
+- Cartes d'abonnements claires avec pastilles vertes « Connecté », états centralisés (hors ligne, quota atteint, connexion expirée…), liste des modèles réellement accessibles, distinction explicite Abonnement / Gratuit / API payante et filtres Tous / Installés / À installer.
+- Tutoriel mis à jour (étape 3 « Brancher ton IA facilement ») et correctif du bouton « Revérifier » qui relance bien le test réel de chaque agent.
+
 ## 2.10.0
 - Flou progressif translucide sur tous les thèmes (y compris Original) : les contenus défilent derrière les en-têtes, la recherche et les boutons avec un dégradé de flou continu, sans bloc opaque ni teinte.
 - Passe design sur Pulse, Mono, Liquid Glass, Obsidian et Obsidian Pulse (en clair, en sombre et dans les utilitaires) ; suppression complète des ombres coupées dans toutes les listes et panneaux.
