@@ -1,5 +1,16 @@
 # Nouveautés
 
+## 2.12.0
+- Trois nouveaux thèmes dans Réglages › Apparence, en clair et en sombre : Éditorial, Terminal rétro et Liquid Chrome. Les thèmes existants restent disponibles.
+- SDK Thèmes V2 : un thème peut changer les formes, les matières, les contours, les ombres, la typographie, la disposition et ajouter des effets graphiques animés. Les thèmes créés avant restent compatibles.
+- Retour à l'apparence Original à tout moment : bouton dans la galerie, menu de la barre de menus ou ⌃⌥⌘0.
+- Correctif : un clic sur le fond ou le texte d'une fenêtre de Piko ne part plus dans l'app située derrière.
+- Correctif : défilement des discussions et des réglages, et fil qui pouvait apparaître vide après un changement de thème.
+- Fenêtre de discussion : largeur et hauteur réglables séparément, même pendant que l'agent répond ; les éléments ne débordent plus et ne se superposent plus en petite taille.
+- La fenêtre des réglages peut être déplacée et garde sa position.
+- Le choix du modèle affiche seulement le logo du fournisseur et le nom court du modèle.
+- Correctif : coins arrondis de la discussion avec le thème Pulse.
+
 ## 2.11.0
 - Connexion aux abonnements IA en un clic, sans Terminal : 13 fournisseurs CLI pris en charge directement dans Réglages › Agents et modèles (Claude Code, Codex CLI / ChatGPT, Antigravity CLI / Google, OpenCode, GitHub Copilot, Cursor, Grok CLI, Mistral Vibe, Cline, Kimi Code, Devin CLI, Muse Code et Pi), en plus d'OpenBot local et distant.
 - Installation gérée en un clic dans un dossier dédié de Piko (sans écraser tes CLI existants) avec barre de progression, vérification cryptographique (SHA-256 / SHA-512), mises à jour différées si une tâche est en cours et retour à la version précédente en cas de souci.
