@@ -1,5 +1,17 @@
 # Nouveautés
 
+## 2.13.0
+- Dictée plus fiable : les réglages sont figés au début de chaque dictée et le texte n'est collé que si tu es toujours dans le même champ (sinon il est copié). Après un échec, tu peux relancer la transcription avec un autre moteur sans redicter.
+- Nouveau raccourci pour recoller la dernière dictée.
+- Les silences et les bruits ne sont plus transcrits.
+- Piko peut reconnaître les mots visibles à l'écran (noms, marques) et apprendre tes corrections (options à activer).
+- Commandes de mise en forme à la voix : « nouvelle ligne », « point d'interrogation », « ouvrez les guillemets »…
+- Mode d'écriture, modèle et langue réglables par logiciel et par site ; étapes de traitement à activer et à réordonner.
+- Historique des dictées avec recherche, modèle utilisé et, au choix, l'audio à réécouter ou retranscrire.
+- Pendant la dictée : mettre les médias en pause, baisser le volume ou couper le son.
+- Correctif : les vidéos et la musique reprennent bien après la dictée.
+- Correctif : la lueur de la pastille de dictée n'est plus coupée.
+
 ## 2.12.0
 - Trois nouveaux thèmes dans Réglages › Apparence, en clair et en sombre : Éditorial, Terminal rétro et Liquid Chrome. Les thèmes existants restent disponibles.
 - SDK Thèmes V2 : un thème peut changer les formes, les matières, les contours, les ombres, la typographie, la disposition et ajouter des effets graphiques animés. Les thèmes créés avant restent compatibles.
