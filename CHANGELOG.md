@@ -1,5 +1,23 @@
 # Nouveautés
 
+## 2.14.0
+- Correctif : « Utiliser » change tout de suite l'agent actif dans la discussion.
+- Correctif : la fenêtre de discussion n'est plus trop grande ni flottante ; la saisie suit la largeur, ta taille est gardée et rien n'est coupé.
+- Correctif : « Rescanner » et la mise à jour d'un agent rafraîchissent sa version et l'invite de mise à jour sans relancer Piko.
+- Correctif : en revenant dans Piko, l'onglet ouvert est conservé.
+- Arrêt réel : Piko demande l'arrêt à l'agent, affiche « Arrêt en cours », puis « Arrêt non confirmé » si l'agent ne répond pas. Les événements tardifs sont ignorés et rien n'est relancé tout seul.
+- Questions et autorisations des agents ACP directement dans la discussion : choix unique, choix multiples, formulaires, portée et ressource visibles. Refus par défaut, expiration après 10 minutes, jamais d'accord automatique ; le mode Question reste en lecture seule.
+- Droits réels de l'agent affichés dans le choix du modèle.
+- Message envoyé pendant une tâche : « Après la tâche en cours » ou « Réorienter maintenant » (seulement là où c'est possible).
+- File d'attente gardée par discussion, pièces jointes comprises : modifier, réordonner, supprimer, mettre en pause.
+- Après un plantage ou une fermeture : tâche marquée « Interrompu », file mise en pause et bouton « Continuer la tâche », sans relance automatique.
+- Choix du modèle : croix pour fermer ; un clic sur un agent plie ou déplie ses modèles, un clic sur un modèle le teste.
+- Correctif : la mise à jour de Claude Code installe bien la dernière version (canal officiel de Claude Code, empreinte SHA-256 vérifiée) et l'invite disparaît.
+- OpenCode : modèles regroupés par source (OpenCode Go, OpenCode Zen, OpenAI…) dans la discussion et l'annotation.
+- Réglages › Agents et modèles : cocher les modèles à afficher pour chaque fournisseur ; les modèles décochés disparaissent du choix dans la discussion et l'annotation (le modèle en cours reste visible).
+- OpenBot : bouton « Ouvrir dans OpenBot » sur « Arrêt non confirmé » et sur la carte d'un message envoyé pendant une tâche.
+- Message tapé pendant une tâche : le carré d'arrêt reste et une flèche d'envoi s'ajoute à côté.
+
 ## 2.13.0
 - Dictée plus fiable : les réglages sont figés au début de chaque dictée et le texte n'est collé que si tu es toujours dans le même champ (sinon il est copié). Après un échec, tu peux relancer la transcription avec un autre moteur sans redicter.
 - Nouveau raccourci pour recoller la dernière dictée.
