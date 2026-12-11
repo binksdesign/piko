@@ -1,5 +1,11 @@
 # Nouveautés
 
+## 2.15.0
+- Dessin sur les captures d'écran : barre d'outils flottante avec dessin libre, surligneur, flèches, rectangles, cercles, gomme, couleur, épaisseur et annuler/rétablir. Cohabite avec les repères numérotés et s'incruste dans l'image envoyée à l'agent.
+- Interfaces interactives dans les conversations : les agents peuvent afficher tableaux triables, graphiques, formulaires, curseurs, calculateurs et mini-interfaces isolées synchronisées au thème, avec renvoi des actions à l'agent et mode texte de secours.
+- Branches de conversation : crée une branche depuis n'importe quel message pour explorer une autre piste avec tout le contexte et les pièces jointes précédents, le choix d'un autre agent ou modèle, une session indépendante et un retour en un clic vers l'originale.
+- Raccourcis d'applications et de sites web dans le tiroir : ajoute, modifie, réorganise et supprime des raccourcis vers tes apps Mac ou tes sites dans Réglages › Tiroir, avec nom personnalisé et icônes monochromes adaptées au thème actif.
+
 ## 2.14.0
 - Correctif : « Utiliser » change tout de suite l'agent actif dans la discussion.
 - Correctif : la fenêtre de discussion n'est plus trop grande ni flottante ; la saisie suit la largeur, ta taille est gardée et rien n'est coupé.
