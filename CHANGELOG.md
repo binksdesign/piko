@@ -1,5 +1,14 @@
 # Nouveautés
 
+## 2.17.0
+- Processeur : Piko ne tourne plus à 100 % en continu (lecture de la dictée qui bouclait après sa fin). Les animations ralentissent et s'arrêtent quand leur fenêtre est cachée.
+- Mémoire : fermer Piko Inspiration libère son flux et ses images ; le cache d'images est plafonné et se vide si le Mac manque de mémoire.
+- Mascotte flottante : plus fluide à déplacer, son tiroir s'ouvre au-dessus si elle est en bas de l'écran et en dessous si elle est en haut. Elle va partout sur l'écran et n'est plus coupée en bas de sa fenêtre.
+- Espace : le fond animé consomme moins de processeur.
+- Annotation : le modèle choisi dans le menu est bien celui affiché et utilisé, aussi pour « Continuer ».
+- Mascotte : les 3 dernières discussions ne s'ouvrent plus au survol ; elles sont dans le clic droit (« Récentes »).
+- Réglages : textes plus courts (le détail apparaît au survol) et cartes plus aérées.
+
 ## 2.16.1
 - Quotas : ceux de Claude Code, Codex et Antigravity réapparaissent dans le tiroir et la mascotte dès le lancement de Piko, sans attendre 5 minutes.
 - Mascotte : au survol, les 3 dernières discussions s'affichent à côté du tiroir ou de la mascotte flottante, sans recouvrir les boutons.
