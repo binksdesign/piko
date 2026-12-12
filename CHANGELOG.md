@@ -1,5 +1,51 @@
 # Nouveautés
 
+## 2.16.0
+- Espace Piko : une vraie fenêtre principale pour tes discussions et tes projets clients (avec sous-projets), sans cadre et avec des dégradés animés. C'est elle qui s'ouvre au lancement de Piko et au clic sur l'icône du Dock.
+- Dictée : nouveau moteur local Cohere Transcribe 2 Nano, plus fidèle sur le français, à télécharger dans Réglages › Dictée. Parakeet reste disponible et plus rapide.
+- Piko MCP : nouvelle page Réglages › Accès des agents externes. Tes agents IA (Codex, Claude…) peuvent chercher des inspirations, gérer tes collections, discussions et projets, avec des permissions par agent, un historique et la révocation.
+- Studio d'utilitaires repensé : discussion à gauche, aperçu interactif à droite, tests automatiques, bibliothèque de composants et « Transformer en utilitaire » depuis une discussion.
+- Actions Finder : un agent qui enchaîne plusieurs étapes, avec progression, arrêt et une protection contre toute suppression de fichiers.
+- Mascottes Petdex : une galerie de mascottes pixel art dans Réglages › Mascotte, avec recherche, filtres et retour à la flamme en un clic.
+- Info-bulles au survol sur tous les boutons sans texte, y compris dans la discussion flottante, le tiroir et la barre Finder.
+- Grande fenêtre de discussion : un bouton ↗ toujours visible en haut de la discussion flottante l’ouvre en grand dans la fenêtre Piko, et ↙ la ramène en flottant.
+- Ouvrir les discussions : chaque ligne de Réglages › Discussions propose la fenêtre flottante ou la grande fenêtre, et Réglages › Fenêtre de discussion choisit l’endroit par défaut.
+- Correction : ouvrir une carte vidéo dans Piko Inspiration ne fait plus planter Piko. Le lecteur est maintenant le lecteur vidéo natif de macOS, créé une seule fois et arrêté à la fermeture.
+- Inspiration : glisse une carte (Découvrir, Enregistrés, une collection ou l'aperçu) vers le Finder ou n'importe quelle app pour obtenir l'image dans la meilleure qualité que le site propose, avec un nom de fichier lisible. Avec plusieurs cartes sélectionnées, toutes sont enregistrées d'un coup, chacune dans son propre fichier.
+- Inspiration : glisse une carte dans une discussion de Piko pour joindre l'image en pleine qualité avec son lien et ses informations (plusieurs cartes sélectionnées d'un coup).
+- Inspiration : dépose une image dans n'importe quelle page ; dans une collection ouverte, elle y va directement, sinon Piko demande dans quelle collection la ranger (ou d'en créer une).
+- Collections d'inspirations : chacune a maintenant son propre dossier dans les données de Piko, avec une vraie copie en pleine qualité de chaque visuel (pas un lien vers la source). Clic droit sur une collection › « Afficher le dossier dans le Finder ». Renommer la collection renomme le dossier ; la supprimer met le dossier à la corbeille.
+- Collections : les vignettes des piles gardent le format de l'image (portrait, paysage ou carré) au lieu d'être recadrées en carré.
+- Correction : glisser une inspiration dans la discussion (flottante ou plein écran) joint bien l'image, même avec plusieurs cartes. La fenêtre flottante ne laisse plus passer le dépôt vers l'app de derrière, le champ de saisie n'y écrit plus le chemin du fichier, et la carte glissée montre sa vignette.
+- Discussion : le titre, la source et les tags d'une carte jointe partent avec le message pour l'agent, sans remplir le champ de saisie.
+- Double-clic sur la barre du haut des fenêtres de Piko (Inspiration, News, Réglages, aperçu) : la fenêtre prend toute la taille de l'écran sans passer en plein écran macOS ; un second double-clic la remet à sa taille. Un double-clic sur l'image derrière le dégradé garde son effet.
+- Meilleur contraste des boutons du haut (Inspiration, News, lecteur d'article) quand le contenu défile dessous : ils ont maintenant un fond sombre légèrement translucide.
+- Correction : Piko News en vue Cartes, les cartes ne débordent plus de leur colonne et ne se chevauchent plus.
+- Piko News et Piko Inspiration : le titre de la fenêtre passe en sticker (Erica One, contour noir et filet blanc), un peu plus grand.
+- Piko News, Inspiration et les enregistrés : le contenu passe sous l'en-tête jusqu'au bord de la fenêtre, avec le flou progressif des réglages et un très léger assombrissement en haut et en bas. Le même voile légèrement sombre s'applique partout où Piko floute un bord (discussion flottante comprise).
+- Inspiration : petit effet de perspective sous la souris sur chaque carte et chaque collection.
+- Collections présentées en piles de 3 ou 4 cartes décalées, qui s'écartent au survol ; un clic ouvre la collection.
+- Le bouton Enregistrer propose tout de suite la collection (ou d'en créer une) et tes tags.
+- Tags personnels sur chaque élément enregistré, avec un filtre « Mes tags » dans Enregistrés et Collections.
+- Recherche par couleur dans tous tes enregistrés ou dans une seule collection.
+- L'aperçu d'un visuel affiche dessous des cartes « Dans le même style », cliquables pour aller plus loin.
+- Piko News : choix de la présentation façon Feedly (titres seuls, magazine, cartes, article).
+- Piko Inspiration : nouvelle fenêtre en mosaïque de visuels et vidéos issus de 132 sources (Behance, Abduzeedo, Motionographer, It's Nice That, Dieline…), avec défilement infini, aperçu vidéo muet au survol, grand aperçu au clic et 15 tags cliquables combinables (Branding, Logo, Motion design, UI/UX…).
+- Inspiration devient une vraie bibliothèque sans fin, façon Cosmos : tape des mots et les résultats arrivent pendant la frappe, depuis Cosmos, Dribbble, Designspiration, DeviantArt et les archives des sites. Filtre par type (images ou vidéos) et par couleur, affine avec des styles proposés et clique « Similaires » sur n'importe quel visuel.
+- Les tags filtrent vraiment : Logo n'affiche plus que des logos, plus de photos mélangées.
+- 35 nouveaux sites d'inspiration (Gessato, Sight Unseen, Minimalissimo, Leibal, siteInspire, Art of the Title, Vimeo Staff Picks, Letterform Archive…).
+- Tri d'Inspiration épuré : catégories, type, couleur, style et collections passent dans des menus déroulants sur une seule ligne, avec un bouton « Effacer ».
+- Inspiration et News reprennent le design des réglages : coins très arrondis, boutons ronds, fond en dégradé vivant et onglet actif en dégradé orange clair vers orange foncé qui coule en boucle.
+- Glisse images, vidéos, documents ou liens web dans tes collections, et utilise ⌘C et ⌘V entre Piko et tes autres apps. Un lien collé devient l'image elle-même ou un signet de la page.
+- Piko News : onglets IA, Design et Tech personnalisables. Crée et supprime des onglets, déplace les sources, change leur tri et retrouve les articles non lus. Le point sur la carte permet de changer le statut d’un article.
+- Inspiration alterne les sites, anticipe le défilement et propose un aperçu pleine fenêtre et une recherche locale par couleurs et composition.
+- Enregistrés et collections communs aux deux fenêtres : enregistre en un clic, range dans une ou plusieurs collections (créer, renommer, réordonner, supprimer), sélection multiple, recherche. Les éléments enregistrés et leur image restent même si le cache est vidé.
+- Envoi au chat : envoie une inspiration ou un article (ou une sélection, ou toute une collection) dans une nouvelle discussion, la discussion en cours ou une récente, ou glisse-le dans la conversation ; image, lien d'origine et informations sont joints.
+- Réglages › Piko Inspiration et Piko News : active ou désactive chaque source, ajoute tes propres flux RSS ou Atom (avec test), change catégorie et tags, filtre par langue, vois les sources indisponibles, vide le cache. Traduction automatique sur le Mac (macOS 26+), sans crédit IA.
+- Discussion : le bandeau « Garder / Annuler » n'apparaît plus après chaque action de l'agent.
+- Mascottes favorites : une étoile sur chaque mascotte de Réglages › Mascotte l'ajoute à ta galerie ; la pastille « Favoris » n'affiche plus que celles-là.
+- Mentions contextuelles : crée des @mentions (dossiers, fichiers, consignes, icône et couleur) dans Réglages › Mentions contextuelles, puis tape @ dans le pop-up pour les joindre. Piko transmet seulement les chemins et les consignes à l'agent, sans lire les fichiers, et bloque l'envoi avec une solution si un dossier a bougé ou disparu.
+
 ## 2.15.0
 - Dessin sur les captures d'écran : barre d'outils flottante avec dessin libre, surligneur, flèches, rectangles, cercles, gomme, couleur, épaisseur et annuler/rétablir. Cohabite avec les repères numérotés et s'incruste dans l'image envoyée à l'agent.
 - Interfaces interactives dans les conversations : les agents peuvent afficher tableaux triables, graphiques, formulaires, curseurs, calculateurs et mini-interfaces isolées synchronisées au thème, avec renvoi des actions à l'agent et mode texte de secours.
