@@ -1,5 +1,10 @@
 # Nouveautés
 
+## 2.16.1
+- Quotas : ceux de Claude Code, Codex et Antigravity réapparaissent dans le tiroir et la mascotte dès le lancement de Piko, sans attendre 5 minutes.
+- Mascotte : au survol, les 3 dernières discussions s'affichent à côté du tiroir ou de la mascotte flottante, sans recouvrir les boutons.
+- Mascotte flottante : les boutons News et Inspiration ouvrent de nouveau leur fenêtre.
+
 ## 2.16.0
 - Espace Piko : une vraie fenêtre principale pour tes discussions et tes projets clients (avec sous-projets), sans cadre et avec des dégradés animés. C'est elle qui s'ouvre au lancement de Piko et au clic sur l'icône du Dock.
 - Dictée : nouveau moteur local Cohere Transcribe 2 Nano, plus fidèle sur le français, à télécharger dans Réglages › Dictée. Parakeet reste disponible et plus rapide.
