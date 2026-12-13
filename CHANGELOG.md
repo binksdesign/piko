@@ -1,5 +1,9 @@
 # Nouveautés
 
+## 2.17.3
+- Dictée dans Piko : l’app ne se fige plus et la pastille s’affiche bien, même avec « Mots visibles à l’écran » activé.
+- Dictée mains libres : un appui bref reste ouvert même quand le micro (casque Bluetooth notamment) met un instant à démarrer.
+
 ## 2.17.2
 - Dictée : la pastille reste visible quand Piko est en arrière-plan.
 - L’arrêt du micro et la préparation de l’audio se font en arrière-plan pour garder Piko réactive à la fin de la dictée.
