@@ -1,5 +1,8 @@
 # Nouveautés
 
+## 2.17.1
+- Le dégradé orange conserve ses couleurs à la création d’un projet et quand une fenêtre s’ouvre au-dessus d’une discussion.
+
 ## 2.17.0
 - Processeur : Piko ne tourne plus à 100 % en continu (lecture de la dictée qui bouclait après sa fin). Les animations ralentissent et s'arrêtent quand leur fenêtre est cachée.
 - Mémoire : fermer Piko Inspiration libère son flux et ses images ; le cache d'images est plafonné et se vide si le Mac manque de mémoire.
