@@ -1,5 +1,9 @@
 # Nouveautés
 
+## 2.17.2
+- Dictée : la pastille reste visible quand Piko est en arrière-plan.
+- L’arrêt du micro et la préparation de l’audio se font en arrière-plan pour garder Piko réactive à la fin de la dictée.
+
 ## 2.17.1
 - Le dégradé orange conserve ses couleurs à la création d’un projet et quand une fenêtre s’ouvre au-dessus d’une discussion.
 
