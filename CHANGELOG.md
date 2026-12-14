@@ -1,5 +1,11 @@
 # Nouveautés
 
+## 2.18.0
+- Chat intégral repensé, avec les discussions regroupées par date et une recherche dans l’historique.
+- Les discussions archivées se retrouvent et se restaurent depuis la barre latérale.
+- Piko propose un titre à partir de la discussion et l’adapte si le sujet change. Un titre choisi à la main est conservé.
+- Les réponses affichent la mascotte et des étapes dépliables. Les outils sont regroupés autour du champ de saisie.
+
 ## 2.17.3
 - Dictée dans Piko : l’app ne se fige plus et la pastille s’affiche bien, même avec « Mots visibles à l’écran » activé.
 - Dictée mains libres : un appui bref reste ouvert même quand le micro (casque Bluetooth notamment) met un instant à démarrer.
