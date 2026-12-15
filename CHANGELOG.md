@@ -1,5 +1,17 @@
 # Nouveautés
 
+## 2.19.0
+- Réglages regroupés par thème avec des onglets, et un nouvel onglet Automatisations pour créer des skills avec « Regarde-moi faire ».
+- Contexte du prompt : fiches Clients et Projets, mentions multiples, et possibilité de les ajouter à tout moment dans l’annotation, y compris pour la Suite.
+- Annotation : choix du projet et icônes qui affichent leur nom au survol.
+- Le contexte d’un client ou d’un projet n’est plus envoyé qu’une fois par discussion.
+- Transfert des annotations vers les apps IA : tous les agents installés sont proposés comme destination.
+- Tutoriel de départ complet, qui présente toutes les nouveautés et se relance une fois après cette mise à jour, même pour les utilisateurs déjà installés.
+- Les onglets des pages de réglages ne sont plus coupés en haut.
+- Conversations préservées dans des archives exportables, historique plus léger et protections des Actions Finder vérifiées.
+- Moins de processeur et de mémoire : animations suspendues quand elles sont invisibles, caches graphiques bornés.
+- Un clic sur l’icône du Dock ouvre les Réglages.
+
 ## 2.18.0
 - Chat intégral repensé, avec les discussions regroupées par date et une recherche dans l’historique.
 - Les discussions archivées se retrouvent et se restaurent depuis la barre latérale.

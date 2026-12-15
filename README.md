@@ -26,7 +26,9 @@ Piko vérifie chaque jour s'il existe une nouvelle version et te propose de l'in
 
 ## Confidentialité
 
-Tes discussions et captures restent sur ton Mac. Elles ne partent qu'à l'agent que tu choisis, au moment où tu envoies. La dictée est reconnue sur ton Mac, sans envoyer ta voix. La vérification des mises à jour interroge GitHub.
+- **Discussions et captures** : Piko conserve l’historique sur ton Mac. Quand tu envoies une demande, l’agent choisi reçoit le texte, les pièces jointes et le contexte activé. Un agent local peut utiliser son service en ligne. Un agent OpenBot distant reçoit les éléments envoyés sur son serveur. Avec OpenBot local, les captures partagées sont copiées dans le dossier de l’agent quand il est accessible.
+- **Dictée** : les modèles installés et la reconnaissance locale de macOS gardent l’audio sur le Mac. Si macOS ne propose pas la reconnaissance locale dans la langue choisie, Piko affiche une erreur. Si tu choisis un fournisseur de dictée en ligne, il reçoit l’audio et les options de reconnaissance. Une étape de reformulation confiée à un agent lui envoie le texte transcrit.
+- **Accès réseau** : la recherche de mises à jour interroge GitHub. Les flux, aperçus et téléchargements d’Inspiration et News contactent leurs sites. Les fonctions de quotas et les outils autorisés peuvent contacter les services configurés.
 
 ## Vérifier le fichier
 
