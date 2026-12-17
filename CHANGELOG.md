@@ -1,5 +1,15 @@
 # Nouveautés
 
+## 2.20.0
+- Nouveau : Piko Colors, pour créer, explorer et ranger des palettes par projet, avec un cadenas sur chaque couleur pour la garder quand on régénère.
+- Nouveau : Piko Fonts, pour composer des duos de polices, tester un logotype avec son logo et régler une hiérarchie typographique.
+- Nouveau : Piko Free Assets, une galerie de ressources gratuites (mockups, typos, 3D, textures, sons, vidéos…) issues de plus de 50 sources, avec favoris et envoi à un agent.
+- Sélecteur de couleurs unifié dans toute l'app : roue, pipette, RGB, CMJN, HSL et OKLCH.
+- Colors et Fonts suivent le projet actif et ont un assistant IA qui agit directement dans la fenêtre.
+- Niveau de raisonnement réglable pour tous les assistants qui le permettent.
+- Free Assets est pilotable par les agents IA via le MCP de Piko.
+- Les assistants IA retrouvent tous vos modèles, pas seulement ceux d'OpenBot.
+
 ## 2.19.0
 - Réglages regroupés par thème avec des onglets, et un nouvel onglet Automatisations pour créer des skills avec « Regarde-moi faire ».
 - Contexte du prompt : fiches Clients et Projets, mentions multiples, et possibilité de les ajouter à tout moment dans l’annotation, y compris pour la Suite.
