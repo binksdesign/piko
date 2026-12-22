@@ -1,5 +1,17 @@
 # Nouveautés
 
+## 2.21.0
+- Annotation : les outils de dessin sont juste au-dessus de la barre du bas, de chaque côté de la mascotte. Ils ne passent plus sous l’encoche.
+- Destinations d’annotation : décochez les apps que vous n’utilisez pas et ajoutez des sites web (ChatGPT, Claude…) qui s’ouvrent dans votre navigateur.
+- Piko Colors et Piko Fonts : un parcours commun en trois étapes, Trouver, Ajuster, Tester.
+- Inspiration : la palette de chaque visuel est extraite automatiquement, y compris ses couleurs vives.
+- Collections : reliez-les à vos projets et à vos clients, et rangez-y directement les fichiers de la boîte à fichiers, sans doublon.
+- Thèmes et utilitaires : partagez-les avec le menu Partager de macOS, puis ouvrez-les d’un double-clic.
+- Réglages : quatre groupes plus clairs et une recherche plus large.
+- La place prise par les images d’Inspiration est réglable.
+- Le tiroir ondule au survol.
+- Textes coupés, espacements et animations revus dans toute l’app, et moins de processeur utilisé quand les Réglages sont ouverts.
+
 ## 2.20.0
 - Nouveau : Piko Colors, pour créer, explorer et ranger des palettes par projet, avec un cadenas sur chaque couleur pour la garder quand on régénère.
 - Nouveau : Piko Fonts, pour composer des duos de polices, tester un logotype avec son logo et régler une hiérarchie typographique.
