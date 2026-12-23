@@ -1,5 +1,13 @@
 # Nouveautés
 
+## 2.22.0
+- Roue contextuelle au secouage de fichiers : secouez des fichiers pour ouvrir une roue avec le dépôt au centre et, tout autour, uniquement les convertisseurs adaptés à vos fichiers. Déposer sur un convertisseur enregistre le fichier converti directement à côté de l’original.
+- Compression & conversion multi-formats en local : 13 formats (WebP, PNG, JPEG, HEIC, AVIF, TIFF, PDF, SVG nettoyé, MP4, HEVC, MOV, GIF animé, M4A), préréglages créatifs, qualité et taille max, depuis la boîte à fichiers ou le tiroir.
+- Moniteur d’apps dans le tiroir (activable dans Réglages › Tiroir) : voyez les apps ouvertes et en arrière-plan, leur mémoire et leurs cœurs, épinglez celles à conserver et fermez les autres en un clic.
+- Recherche visuelle et texte 100 % locale dans Piko Inspiration : cherchez un visuel à partir d’une image ou du presse-papiers, ou par mots-clés et texte détecté dans vos visuels, directement sur votre Mac.
+- Planche moodboard infinie dans les collections Inspiration : basculez entre Grille et Planche avec zoom libre, notes, rangement auto, export PNG haute définition et mode fenêtre flottante au-dessus de vos logiciels.
+- Marges de flou corrigées dans toute l’app : les barres flottantes, boutons et premiers/derniers éléments des pages défilantes restent nets et cliquables tout en gardant le flou haut et bas.
+
 ## 2.21.0
 - Annotation : les outils de dessin sont juste au-dessus de la barre du bas, de chaque côté de la mascotte. Ils ne passent plus sous l’encoche.
 - Destinations d’annotation : décochez les apps que vous n’utilisez pas et ajoutez des sites web (ChatGPT, Claude…) qui s’ouvrent dans votre navigateur.
