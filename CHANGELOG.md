@@ -1,5 +1,14 @@
 # Nouveautés
 
+## 2.23.0
+- Piko Shortcuts affiche les raccourcis du logiciel actif. Survolez le petit trait au-dessus du tiroir ou utilisez le bouton clavier de la mascotte. Cliquez sur une commande ou cherchez-la dans le catalogue et validez avec Entrée. Les favoris sont personnalisables par logiciel.
+- Piko Search réunit clients, projets, inspirations, palettes, typographies, presse-papiers, utilitaires et commandes du logiciel actif dans une seule recherche.
+- Piko Context permet de combiner clients, projets et mentions, puis de choisir les informations et les pièces jointes à glisser vers une IA. Vous pouvez aussi copier le texte ou exporter le dossier complet.
+- Presse-papiers au clavier. Parcourez les éléments avec les flèches et appuyez sur Entrée pour coller dans le champ détecté ou copier ailleurs. Épinglez vos textes et retrouvez une capture grâce au texte reconnu localement.
+- La roue au secouage permet de détourer une image, de créer une archive ZIP ou de ranger des fichiers dans une collection Inspiration.
+- Sur vos planches Inspiration, ajoutez une palette enregistrée ou extraite d’un visuel et exportez la planche en PDF.
+- Le tutoriel présente ces gestes dans le chapitre « Quatre gestes utiles ». Les agents IA disposent aussi de nouvelles commandes MCP selon les accès accordés.
+
 ## 2.22.0
 - Roue contextuelle au secouage de fichiers : secouez des fichiers pour ouvrir une roue avec le dépôt au centre et, tout autour, uniquement les convertisseurs adaptés à vos fichiers. Déposer sur un convertisseur enregistre le fichier converti directement à côté de l’original.
 - Compression & conversion multi-formats en local : 13 formats (WebP, PNG, JPEG, HEIC, AVIF, TIFF, PDF, SVG nettoyé, MP4, HEVC, MOV, GIF animé, M4A), préréglages créatifs, qualité et taille max, depuis la boîte à fichiers ou le tiroir.
